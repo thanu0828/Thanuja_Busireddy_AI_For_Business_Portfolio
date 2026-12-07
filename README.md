@@ -25,4 +25,4 @@ Project 5 Chapter 8: Dimensionality Reduction<br>
 Project 6 Chapter 10: Artificial Neural Networks<br>
 Project 7 Chapter 16: Natural Language Processing<br>
 5. Link to the Project Notebooks:<br> 
-https://drive.google.com/drive/folders/1I_XtY8bmwdgH_CsWbgO4CGKw18GBLwD-?usp=sharing
+[Link to Project on Google](https://drive.google.com/drive/folders/1I_XtY8bmwdgH_CsWbgO4CGKw18GBLwD-?usp=sharing)
